@@ -19,6 +19,7 @@ image:
 2. [Chicago Marathon](https://results.chicagomarathon.com/2023/?content=detail&fpid=search&pid=search&idp=9TGG9638289F4B&lang=EN_CAP&event=MAR&search%5Bname%5D=meagher&search_event=MAR), Oct. 9, 2023. **4:24:12** finish; 10:05/mile pace.
 3. [New York City Marathon](https://results.nyrr.org/event/M2024/result/14889), Nov. 3, 2024. **4:01:05** finish; 9:12/mile pace.
 4. [Marine Corps Marathon](https://rtrt.me/ulink/MCMA/MCM-2025/tracker/RHEDLBMZ/focus), Oct. 26, 2025. **3:54:41** finish; 8:58/mile pace.
+5. [Philadelphia Marathon](https://mychiptime.com/searchevent.php?id=17626&bib=10361), Nov. 22, 2026. **3:50:46** finish; 8:48/mile pace.
 
 ## Half Marathons
 1. [Pittsburgh Half Marathon](http://results.xacte.com/?mid=79), May 1, 2016. **1:49:37** finish; 8:21/mile pace.
